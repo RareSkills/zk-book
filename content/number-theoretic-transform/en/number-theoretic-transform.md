@@ -190,9 +190,9 @@ If you notice any mistakes or problems in the text, please open an issue or pull
 
 [Signal Flow Graphs](https://rareskills.io/post/signal-flow-graphs). NTT is frequently modeled with signal flow graphs. This chapter is a quick refresher on the topic.
 
-Signal Flow Graphs in NTT. Here, we construct the signal flow graph for the algorithm presented in *NTT by Hand*. The resulting graph will be used to reason about the algorithm.
+[Signal Flow Graphs in NTT](https://rareskills.io/post/signal-flow-graphs). Here, we construct the signal flow graph for the algorithm presented in *NTT by Hand*. The resulting graph will be used to reason about the algorithm.
 
-Decimation in Time and Decimation in Frequency. The algorithm we used to compute the NTT by hand is functionally equivalent to production NTT algorithm implementations, but there are some minor variations. In this chapter, we show actual NTT implementations used in production.
+[Decimation in Time and Decimation in Frequency](https://rareskills.io/post/dit-dif). The algorithm we used to compute the NTT by hand is functionally equivalent to production NTT algorithm implementations, but there are some minor variations. In this chapter, we show actual NTT implementations used in production.
 
 Radix-2 DIT Algorithm in Python. The NTT has several algorithmic variations, two of which are DIF (Decimation in Frequency) and DIT (Decimation in Time). The former was explained in the previous chapter; in this chapter, we explain the latter.
 
