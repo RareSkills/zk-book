@@ -1,6 +1,6 @@
 # Elementary Group Theory for Programmers
 
-![Group Theory Hero Image](https://static.wixstatic.com/media/935a00_fd134878f9e449418c68ee94bc24cfd9~mv2.png/v1/fill/w_1000,h_1000,al_c,q_90,enc_auto/935a00_fd134878f9e449418c68ee94bc24cfd9~mv2.png)
+![Group Theory Hero Image](https://cdn.rareskills.io/github-images/08ae8d1fd40d0a87-935a00_fd134878f9e449418c68ee94bc24cfd9_mv2.png)
 
 This article provides several examples of algebraic groups so that you can build an intuition for them.
 
