@@ -9,7 +9,7 @@ It’s easy to visualize smooth elliptic curves, but what do elliptic curves ove
 
 The following is a plot of $y² = x³ + 3 \pmod {23}$
 
-![Plot of y² = x³ + 3 \pmod 23](https://static.wixstatic.com/media/935a00_9b8594bdeb9b4eb580847f1d5ffcd6c0~mv2.png/v1/fill/w_614,h_678,al_c,lg_1,q_90,enc_auto/935a00_9b8594bdeb9b4eb580847f1d5ffcd6c0~mv2.png)
+![Plot of y² = x³ + 3 \pmod 23](https://cdn.rareskills.io/github-images/6fda3fba3cee568a-935a00_9b8594bdeb9b4eb580847f1d5ffcd6c0_mv2.png)
 
 Because we only allow integer inputs (more specifically, finite field elements), we are not going to obtain a smooth plot.
 
@@ -20,9 +20,9 @@ Code to generate this plot will be provided later.
 ### The prime number changes the plot dramatically
 Here are some plots of $y² = x³ + 3$ done over modulo 11, 23, 31, and 41 respectively. The higher the modulus, the more points it holds, and the more complex the plot appears to be.
 
-![Plot of elliptic curves modulo 11, 23](https://static.wixstatic.com/media/935a00_e592040ff7174e81a1f32ed7ed70a150~mv2.png/v1/fill/w_1053,h_565,al_c,q_90,enc_auto/935a00_e592040ff7174e81a1f32ed7ed70a150~mv2.png)
+![Plot of elliptic curves modulo 11, 23](https://cdn.rareskills.io/github-images/72a8cb84a2f1330d-935a00_e592040ff7174e81a1f32ed7ed70a150_mv2.png)
 
-![Plot of elliptic curves modulo 23, 31](https://static.wixstatic.com/media/935a00_382bd8455deb45efba13fdb7d77517b4~mv2.png/v1/fill/w_1053,h_565,al_c,q_90,enc_auto/935a00_382bd8455deb45efba13fdb7d77517b4~mv2.png)
+![Plot of elliptic curves modulo 23, 31](https://cdn.rareskills.io/github-images/bb920d64ceef4b38-935a00_382bd8455deb45efba13fdb7d77517b4_mv2.png)
 
 We established in the previous article that elliptic curve points with the "connect and flip" operation are a group. When we do this over a finite field, it remains a group, but it becomes a cyclic group, which is tremendously useful for our application. Why it is cyclic unfortunately will require some very involved math, so you’ll just have to accept that for now. But this should not be too surprising. We have a finite number of points, so generating each point by carrying out $(x + 1)G, (x + 2)G, … (x + \text{order} - 1)G$ should at least seem plausible.
 
@@ -161,7 +161,7 @@ plt.plot();
 
 The result of the plot is shown below:
 
-![Plot of y² = x³ + 3 (mod 11)](https://static.wixstatic.com/media/935a00_2355ae79d450498eb3ee5b6721634b43~mv2.png/v1/fill/w_614,h_678,al_c,lg_1,q_90,enc_auto/935a00_2355ae79d450498eb3ee5b6721634b43~mv2.png)
+![Plot of y² = x³ + 3 (mod 11)](https://cdn.rareskills.io/github-images/07fc4e2b0141e446-935a00_2355ae79d450498eb3ee5b6721634b43_mv2.png)
 
 Some observations:
 
@@ -270,7 +270,7 @@ for i in range(0, 11):
 
 The red text can be thought of as starting with the identity element, and how many times we added the generator to it.
 
-![plot of y^2 = x^3 + 3 (mod 11) with the points numbered](https://static.wixstatic.com/media/935a00_3e9b90d38e9c4c4a82b34d138fa9f49c~mv2.png/v1/fill/w_1063,h_565,al_c,q_90,enc_auto/935a00_3e9b90d38e9c4c4a82b34d138fa9f49c~mv2.png)
+![plot of y^2 = x^3 + 3 (mod 11) with the points numbered](https://cdn.rareskills.io/github-images/717064d59e1ade64-935a00_3e9b90d38e9c4c4a82b34d138fa9f49c_mv2.png)
 
 ### Point inverses are still vertically symmetric
 Here is an interesting observation: note that points that share the same x-value add up to 12, which corresponds to the identity element $(12 \mod 12 = 0)$. If we add the point $(4, 1)$, which is point 11 in our plot to $(4, 10)$, we will get the point at in infinity, which would be the 12th element in the group.
@@ -333,7 +333,7 @@ The number printed above is huge for a reason. We do not want attackers to be ab
 
 Here is a plot of the first 1000 points:
 
-![plot of first 1000 points of bn128](https://static.wixstatic.com/media/935a00_d9bd567f47c247f588061305dc97940e~mv2.png/v1/fill/w_656,h_514,al_c,lg_1,q_85,enc_auto/935a00_d9bd567f47c247f588061305dc97940e~mv2.png)
+![plot of first 1000 points of bn128](https://cdn.rareskills.io/github-images/21c5f3d3ed27b7b0-935a00_d9bd567f47c247f588061305dc97940e_mv2.png)
 
 And this is the code to generate the plot above:
 
